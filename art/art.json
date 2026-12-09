@@ -1,0 +1,13 @@
+{
+  "icon": "icon.png",
+  "cover": "cover.png",
+  "background": "background.png",
+  "logo": "logo.png",
+  "title": "title.png",
+  "screenshots": [
+    { "path": "screenshot-1.png", "label": "Level 8: a triplet falls toward a well packed with jewels" },
+    { "path": "screenshot-2.png", "label": "A triplet drops down the right side of a crowded well" },
+    { "path": "screenshot-3.png", "label": "A three-step chain has just emptied most of the well" },
+    { "path": "screenshot-4.png", "label": "Choosing a column for an orange and red triplet at level 6" }
+  ]
+}

@@ -53,3 +53,13 @@ horizontal match resolution, and stereo audio output.
 
 [WasmCart](https://wasmcart.org/) is an open format and runtime for portable
 WebAssembly game cartridges.
+
+## Launcher art
+
+The cart carries its own icon, cover, background, logo, title screen and
+labelled screenshots (`art/`, packed with `--art`). They are made from the
+game itself: `art-src/sim.mjs` plays the game with a placement bot and keeps
+its pad schedule, `art-src/shoot.mjs` replays that schedule on the packed cart
+through romdev and captures the screenshots (and checks the board matches),
+and `art-src/make-art.mjs` draws the cover, background, logo and icon with the
+game's own jewels, frame, colours and 3x5 font, read from `game.wat`.
